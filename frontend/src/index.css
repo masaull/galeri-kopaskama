@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #ffffff; /* Putih bersih ala YouTube Light */
+  color: #0f0f0f; /* Hitam pekat untuk teks */
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', 'Arial', sans-serif;
+}
+
+/* Custom Scrollbar ala YouTube Light */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaaaaa;
+}
