@@ -1,15 +1,12 @@
 import axios from 'axios';
 
 // Konfigurasi Instance Axios
-// Ubah baseURL ke alamat server backend Anda
+// Menggunakan VITE_API_URL dari .env jika ada, jika tidak gunakan URL production
 const api = axios.create({
-  baseURL: 'http://localhost:5000',
+  baseURL: import.meta.env.VITE_API_URL || 'https://api.galeri.kopaskama.my.id',
   headers: {
     'Content-Type': 'application/json',
   },
 });
-
-// Anda bisa menambahkan interceptor untuk otentikasi (JWT) di sini di masa depan
-// api.interceptors.request.use((config) => { ... });
 
 export default api;
